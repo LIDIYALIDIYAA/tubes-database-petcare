@@ -1,0 +1,14 @@
+<?php
+/**
+ * Salin file ini menjadi `config/database.local.php` untuk menimpa
+ * kredensial database (misalnya saat deploy ke hosting InfinityFree / Alwaysdata).
+ * File `config/database.local.php` sudah masuk .gitignore agar aman di GitHub.
+ */
+
+return [
+    'host' => 'sqlXXX.infinityfree.com',
+    'port' => '3306',
+    'name' => 'if0_XXXXXXXX_petcare',
+    'user' => 'if0_XXXXXXXX',
+    'pass' => 'PASSWORD_DATABASE_HOSTING',
+];

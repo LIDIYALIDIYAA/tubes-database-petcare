@@ -1,0 +1,15 @@
+# File konfigurasi lokal / kredensial hosting (jangan commit password asli)
+config/database.local.php
+.env
+.env.*
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+
+# Opsional: hilangkan tanda # di bawah jika tidak ingin upload file laporan ke GitHub
+# LAPORAN_TUGAS_BESAR_PET_CARE.docx
