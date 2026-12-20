@@ -2,7 +2,7 @@
 
 Aplikasi web berbasis **PHP 8 (PDO)** dan **MySQL** untuk mengelola data pemilik hewan, pasien hewan peliharaan, layanan perawatan, tenaga medis/groomer, jadwal kunjungan, rekam medis, hingga laporan pendapatan.
 
-> **Live Demo:** _(isi URL setelah deploy, mis. `https://namasite.infinityfreeapp.com/`)_
+> **Live Demo:** https://petcareklinik.infinityfreeapp.com/
 
 ---
 
