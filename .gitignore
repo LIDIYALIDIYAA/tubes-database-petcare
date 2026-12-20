@@ -11,5 +11,6 @@ desktop.ini
 .vscode/
 .idea/
 
-# Opsional: hilangkan tanda # di bawah jika tidak ingin upload file laporan ke GitHub
-# LAPORAN_TUGAS_BESAR_PET_CARE.docx
+# File laporan lokal (tidak di-upload ke GitHub)
+LAPORAN_APLIKASI_PET_CARE.md
+LAPORAN_TUGAS_BESAR_PET_CARE.docx
